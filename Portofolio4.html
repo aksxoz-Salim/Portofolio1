@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Salim Aks</title>
+  <meta name="description" content="Portfolio de Salim Aks — Développeur Web | Frontend | UI/UX" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Favicon (remplace assets/favicon.png si besoin) -->
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <!-- Main stylesheet (je t'envoie le contenu ensuite) -->
+  <link rel="stylesheet" href="Style3.css">
+  <!-- Optional: icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</head>
+<body>
+    <canvas id="bg-animation"></canvas>
+
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Salim<span class="accent">Aks</span></a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#hero" data-link>Accueil</a></li>
+          <li><a href="#about" data-link>À propos</a></li>
+          <li><a href="#skills" data-link>Compétences</a></li>
+          <li><a href="#projects" data-link>Projets</a></li>
+          <li><a href="#testimonials" data-link>Témoignages</a></li>
+          <li><a href="#contact" data-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="assets/cv.pdf" download>Télécharger CV</a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu"><i class="fa fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Salut, je suis <span class="name">Salim Aks</span></h1>
+          <p class="hero-subtitle">
+            <span id="typewriter" aria-hidden="true"></span>
+            <span class="sr-only">Développeur Web — Frontend • UI/UX — Créateur d'expériences performantes</span>
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+          </div>
+
+          <ul class="hero-stats" aria-hidden="true">
+            <li><strong class="stat" data-target="18">0</strong><span>Projets</span></li>
+            <li><strong class="stat" data-target="6">0</strong><span>Clients</span></li>
+            <li><strong class="stat" data-target="1400">0</strong><span>Heures</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <!-- image with parallax / tilt effect hook -->
+          <div class="portrait" data-tilt data-tilt-glare data-tilt-max="12">
+            <img src="assets/profile.jpg" alt="Photo de Salim Aks — développeur web" />
+            <div class="portrait-decor"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/profile-2.jpg" alt="Salim en action" class="about-photo" />
+        </div>
+        <div class="about-content">
+          <h2>À propos de moi</h2>
+          <p class="lead">Je suis un développeur web junior passionné par la création d'interfaces propres, accessibles et performantes. J'aime transformer des idées en produits numériques simples et élégants.</p>
+
+          <ul class="about-points">
+            <li><strong>Stack :</strong> HTML, CSS, JavaScript, React, Node.js ,PHP </li>
+            <li><strong>Focus :</strong> UI/UX, performance, accessibilité</li>
+            <li><strong>Langues :</strong> Français, Anglais</li>
+          </ul>
+
+          <div class="about-ctas">
+            <a class="btn btn-outline" href="assets/cv.pdf" download>Télécharger CV</a>
+            <a class="btn" href="#projects">Voir mes travaux</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+   <section id="skills">
+    <h2>Compétences</h2>
+    <div class="skills-container">
+        <div class="skill">
+            <i class="fab fa-html5"></i>
+            <p>HTML5</p>
+        </div>
+        <div class="skill">
+            <i class="fab fa-css3-alt"></i>
+            <p>CSS3</p>
+        </div>
+        <div class="skill">
+            <i class="fab fa-js"></i>
+            <p>JavaScript</p>
+        </div>
+        <div class="skill">
+            <i class="fab fa-react"></i>
+            <p>React</p>
+        </div>
+         <div class="skill">
+            <i class="fab fa-github"></i>
+            <p>GitHub</p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2>Projets récents</h2>
+        <section id="projects" class="projects">
+  <h2>Mes Projets</h2>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-image">
+        <img src="https://via.placeholder.com/400x250" alt="Projet 1">
+      </div>
+      <div class="project-info">
+        <h3>Projet 1</h3>
+        <p>Site vitrine moderne réalisé en HTML, CSS et JavaScript avec animations avancées.</p>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-image">
+        <img src="https://via.placeholder.com/400x250" alt="Projet 2">
+      </div>
+      <div class="project-info">
+        <h3>Projet 2</h3>
+        <p>Application web responsive développée avec React et API REST.</p>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-image">
+        <img src="https://via.placeholder.com/400x250" alt="Projet 3">
+      </div>
+      <div class="project-info">
+        <h3>Projet 3</h3>
+        <p>Portfolio minimaliste et élégant conçu pour un client freelance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <div class="projects-controls">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="app">App</button>
+          <button class="filter-btn" data-filter="ui">UI</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- project 1 -->
+          <article class="project-card" data-tags="web ui" data-anim="parallax">
+            <figure class="project-media">
+              <img src="assets/project1.jpg" alt="Projet 1 — site vitrine">
+            </figure>
+            <div class="project-body">
+              <h3>Site Vitrine — Restaurant</h3>
+              <p>Site responsive, menu interactif et réservation en JS.</p>
+              <div class="project-actions">
+                <button class="btn btn-sm open-modal" data-id="p1">Détails</button>
+                <a class="link" href="#" target="_blank" rel="noopener">Voir live</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- project 2 -->
+          <article class="project-card" data-tags="app web" data-anim="parallax">
+            <figure class="project-media">
+              <img src="assets/project2.jpg" alt="Projet 2 — web app">
+            </figure>
+            <div class="project-body">
+              <h3>Gestion de tâches — Web App</h3>
+              <p>App CRUD avec authentification et API.</p>
+              <div class="project-actions">
+                <button class="btn btn-sm open-modal" data-id="p2">Détails</button>
+                <a class="link" href="#" target="_blank" rel="noopener">Voir code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- project 3 -->
+          <article class="project-card" data-tags="ui" data-anim="parallax">
+            <figure class="project-media">
+              <img src="assets/project3.jpg" alt="Projet 3 — portfolio">
+            </figure>
+            <div class="project-body">
+              <h3>Portfolio Interactif</h3>
+              <p>Animations et micro-interactions pour une présentation pro.</p>
+              <div class="project-actions">
+                <button class="btn btn-sm open-modal" data-id="p3">Détails</button>
+                <a class="link" href="#" target="_blank" rel="noopener">Voir live</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Modal (dynamic content) -->
+      <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-panel">
+          <button class="modal-close" aria-label="Fermer la fenêtre">&times;</button>
+          <div class="modal-grid">
+            <div class="modal-media">
+              <img src="" alt="" id="modal-image">
+            </div>
+            <div class="modal-info">
+              <h3 id="modal-title">Titre projet</h3>
+              <p id="modal-desc">Description détaillée du projet.</p>
+              <p><strong>Tech :</strong> <span id="modal-tech"></span></p>
+              <div class="modal-links">
+                <a id="modal-live" class="btn btn-primary" href="#" target="_blank" rel="noopener">Voir live</a>
+                <a id="modal-code" class="btn btn-outline" href="#" target="_blank" rel="noopener">Voir code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <h2>Témoignages</h2>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-anim="flip">
+            <blockquote>« Excellent travail — communication fluide et rendu pro. »</blockquote>
+            <cite>— Client A, CEO</cite>
+          </div>
+
+          <div class="testimonial-card" data-anim="flip">
+            <blockquote>« Livré dans les temps, code propre et documenté. »</blockquote>
+            <cite>— Client B, Product Manager</cite>
+          </div>
+
+          <div class="testimonial-card" data-anim="flip">
+            <blockquote>« Recommandé pour les petites entreprises désirant un site moderne. »</blockquote>
+            <cite>— Client C</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>Contact</h2>
+          <p class="lead">Envoyez-moi un message — je réponds rapidement.</p>
+
+          <form id="contact-form" aria-label="Formulaire de contact">
+            <div class="form-row">
+              <input name="name" type="text" placeholder="Nom" required />
+              <input name="email" type="email" placeholder="Email" required />
+            </div>
+            <textarea name="message" rows="6" placeholder="Votre message" required></textarea>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Envoyer</button>
+              <button class="btn btn-ghost" type="reset">Réinitialiser</button>
+            </div>
+
+            <p id="form-status" aria-live="polite" class="form-status"></p>
+          </form>
+        </div>
+
+        <aside class="contact-aside">
+          <div class="contact-info">
+            <h3>Infos</h3>
+            <p><i class="fa fa-envelope"></i> salimsoule525@gmail.com</p>
+            <p><i class="fa fa-phone"></i> +229 01 40 42 32 55</p>
+            <p><i class="fa fa-map-marker-alt"></i> Benin</p>
+
+            <div class="socials">
+              <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+          </div>
+
+          <div class="newsletter">
+            <h4>Newsletter</h4>
+            <p>Inscris-toi pour des updates (optionnel)</p>
+            <form id="newsletter-form">
+              <input name="newsletter" type="email" placeholder="Ton email" />
+              <button class="btn btn-outline" type="submit">S'inscrire</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> — Salim Aks. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#">Mentions</a>
+        <a href="#">Politique</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ==========
+       External libs used by the upcoming script.js:
+       - GSAP (animations)
+       - ScrollReveal (scroll reveal)
+       - Vanilla-tilt (tilt effect on portrait)
+  -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.3/vanilla-tilt.min.js" crossorigin="anonymous"></script>
+
+  <!-- Main JS (je t'envoie le contenu ensuite) -->
+  <script src="java2.js"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+</body>
+</html>
+
